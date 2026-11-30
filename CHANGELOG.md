@@ -2,6 +2,14 @@
 
 Newest first. One entry per change made in GHL. Note the workflow, what changed, and anything still open.
 
+## 2026-11-29 (client launch messages)
+
+- **Launch text + email to the client** when the build is done, from Luis, for all 9 recurring products (new orders only) and the two one-time setups. Copy and rules in `messages/launch-messages.md`.
+- **[CS.CODE] x9:** added `SMS | Launch | CODE Live` and `Email | Launch | CODE Live` on the new-order branch, right after the build-complete tag is removed and before the review cards are created. Luis's CSR onboarding review card now opens with "FIRST REVIEW: LAUNCH FOLLOW-UP". Renewal branch, [SYS.17] hooks and Slack alerts unchanged. Tested end to end on the test contact through [CS.LSAM] (text and email received). Versions: GBPM 36, LSAM 31, LSB 27, PLAT 30, GADS 34, MADS 32, SOCG 22, SOCM 26, REV 21.
+- **New [CS.LAUNCH.01] One-Time Setup Launch Message - LSAS / GBPS** (`5e747102-e584-4e3e-acba-8f95d9b1d0d1`): triggers on "LSAS Tech |" / "GBPS Tech |" project cards set to Completed; sends the setup-complete text and email with a soft offer of ongoing management.
+- **[CS.01]** (version 43): Luis's "project complete" email now says the launch text and email went out automatically and to follow up on the review card.
+- **[ORD.01]** (version 193): the 11 onboarding build cards (9 recurring Tech / Content / Build, LSAS Tech, GBPS Tech) say in WHEN DONE that completing the card sends the client the launch message. Applied by Workflow AI; all 47 cards verified against the repo, nothing else changed.
+
 ## 2026-11-25 (WEB cards; card pass complete)
 
 - **[ORD.01] WEB cards** (Landing Page, Essentials, Pro, Premium for Tech and CSR, plus WEBD Domain): text matched the repo on all nine; live had 6 to 7 empty spacer paragraphs each. Final spacing applied by Workflow AI in three runs (version 189 → 192). Reviewed by API: only the nine WEB Create Task actions changed; banners intact, no empty paragraphs, all nine match the repo. WEB is setup only (no review workflow).
