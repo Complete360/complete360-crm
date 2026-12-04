@@ -9,6 +9,8 @@ Migration variants (`*-migration.html`) are not in any workflow. They are for ba
 
 ## `ord01/` · [ORD.01] Order Intake
 
+LSB has no CSR project cards (removed Dec 4, [ORD.01] version 195): LSB has no onboarding form or call, so Gabriel's Tech card is the only LSB SET card. Luis's LSB work is on his [CS.LSB] review cards.
+
 | File | Workflow action | Assigned | Status |
 |---|---|---|---|
 | `gads-csr-onboarding.html` | Create Task \| Projects \| GADS CSR - Luis (Onboarding) | Luis | live matches repo (Nov 24); applied in [ORD.01] by Workflow AI with the final spacing rule |
@@ -27,10 +29,8 @@ Migration variants (`*-migration.html`) are not in any workflow. They are for ba
 | `lsam-tech-renewal.html` | Create Task \| Projects \| LSAM Tech - Gabriel (Renewal) | Gabriel | live matches repo (Nov 24); pasted by hand |
 | `lsas-csr.html` | Create Task \| Projects \| LSAS CSR - Luis | Luis | live matches repo (Nov 24); applied in [ORD.01] by Workflow AI with the final spacing rule (custom values are plain tokens) |
 | `lsas-tech.html` | Create Task \| Projects \| LSAS Tech - Gabriel | Gabriel | live matches repo (Nov 29); launch-message sentence added in WHEN DONE by Workflow AI |
-| `lsb-csr-onboarding.html` | Create Task \| Projects \| LSB CSR - Luis (Onboarding) | Luis | live matches repo (Nov 24); no appointment, no onboarding form, NAP matches live GBP |
-| `lsb-csr-renewal.html` | Create Task \| Projects \| LSB CSR - Luis (Renewal) | Luis | live matches repo (Nov 24); Prospect Report section removed ([SYS.17] subtask) |
-| `lsb-tech-onboarding.html` | Create Task \| Projects \| LSB Tech - Gabriel (Onboarding) | Gabriel | live matches repo (Nov 29); launch-message sentence added in WHEN DONE by Workflow AI |
-| `lsb-tech-renewal.html` | Create Task \| Projects \| LSB Tech - Gabriel (Renewal) | Gabriel | live matches repo (Nov 24); applied in [ORD.01] by Workflow AI with the final spacing rule |
+| `lsb-tech-onboarding.html` | Create Task \| Projects \| LSB Tech - Gabriel (Onboarding) | Gabriel | live matches repo (Dec 4); pasted by hand: starts as To Do with no Luis handoff (LSB CSR SET cards removed), NAP issues go to Luis by @mention |
+| `lsb-tech-renewal.html` | Create Task \| Projects \| LSB Tech - Gabriel (Renewal) | Gabriel | live matches repo (Dec 4); pasted by hand: starts as To Do with no Luis check-in (LSB CSR SET cards removed), NAP checked against the live GBP |
 | `mads-csr-onboarding.html` | Create Task \| Projects \| MADS CSR - Luis (Onboarding) | Luis | live matches repo (Nov 24); applied in [ORD.01] by Workflow AI with the final spacing rule |
 | `mads-csr-renewal.html` | Create Task \| Projects \| MADS CSR - Luis (Renewal) | Luis | live matches repo (Nov 24); applied in [ORD.01] by Workflow AI with the final spacing rule |
 | `mads-tech-onboarding.html` | Create Task \| Projects \| MADS Tech - Gabriel (Onboarding) | Gabriel | live matches repo (Nov 29); launch-message sentence added in WHEN DONE by Workflow AI |

@@ -2,6 +2,14 @@
 
 Newest first. One entry per change made in GHL. Note the workflow, what changed, and anything still open.
 
+## 2026-12-04 (LSB: Luis's project cards removed)
+
+- **[ORD.01]** (version 195 → 197): deleted `Create Task | Projects | LSB CSR - Luis (Onboarding)` and `LSB CSR - Luis (Renewal)`. LSB has no onboarding form or call ([ONB.LSB.01] tells the client there is nothing to do), so Luis's card had nothing to track and Gabriel's card was waiting on a handoff that never came. Each LSB Tech card now leads straight to `Add to Workflow | CS.LSB`; verified by API.
+- **[ORD.01] LSB Tech Onboarding and Renewal:** pasted by hand. STATUS starts with "To Do: start right away" instead of "Scheduled: waiting on Luis's handoff / check-in"; NAP is checked against the live GBP, and Gabriel @mentions Luis in a contact note only if something looks off. Banners, chips and spacing intact; live text matches the repo.
+- **Renewal coverage without the CSR SET card:** the previous term's review cards are still closed out by whoever confirms the renewal order (and Luis's new [ACR] LSB CSR renewal card reminds him); new-term NAP changes are confirmed on that card's first review.
+- **Open LSB review cards with old spacers:** 10 [ACR] LSB cards created Nov 4 to Nov 23 (before the Nov 30 [CS.LSB] spacing fix) still have empty spacer paragraphs. 1 CSR card fixed by task API (spacing correct; banner color lost, as expected; a highlight mark was also stripped). The other 9 are open: task API (loses banner colors) or by hand in the card editor (keeps them).
+- **Still open:** the [CS.LSB] CSR Renewal review card still says "The renewal check-in already happened on your project card"; needs rewording now that there is no CSR renewal project card. 1 LSB CSR SET card created before this change is still open on the board.
+
 ## 2026-11-29 (client launch messages)
 
 - **Launch text + email to the client** when the build is done, from Luis, for all 9 recurring products (new orders only) and the two one-time setups. Copy and rules in `messages/launch-messages.md`.
