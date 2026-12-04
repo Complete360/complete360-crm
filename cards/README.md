@@ -98,7 +98,7 @@ LSB has no CSR project cards (removed Dec 4, [ORD.01] version 195): LSB has no o
 |---|---|---|---|
 | `lsb-csr-migration.html` | backfill only (not in a workflow) | Luis | from ACR doc (Oct 28), not yet checked against live |
 | `lsb-csr-onboarding.html` | Create Task \| Account Reviews \| LSB CSR - Luis (Onboarding) | Luis | pushed by API Nov 29: first review is now LAUNCH FOLLOW-UP (launch text and email sent by the workflow) |
-| `lsb-csr-renewal.html` | Create Task \| Account Reviews \| LSB CSR - Luis (Renewal) | Luis | rebuilt from live text (Nov 24); pushed to [CS.LSB] by API with final spacing and close-out wording |
+| `lsb-csr-renewal.html` | Create Task \| Account Reviews \| LSB CSR - Luis (Renewal) | Luis | pushed by API Dec 4 ([CS.LSB] v32): banner says the first review is the renewal check-in (no CSR renewal project card anymore) |
 | `lsb-tech-migration.html` | backfill only (not in a workflow) | Gabriel | from ACR doc (Oct 28), not yet checked against live |
 | `lsb-tech-onboarding.html` | Create Task \| Account Reviews \| LSB Tech - Gabriel (Onboarding) | Gabriel | rebuilt from live text (Nov 24); pushed to [CS.LSB] by API with final spacing and close-out wording |
 | `lsb-tech-renewal.html` | Create Task \| Account Reviews \| LSB Tech - Gabriel (Renewal) | Gabriel | rebuilt from live text (Nov 24); pushed to [CS.LSB] by API with final spacing and close-out wording |
